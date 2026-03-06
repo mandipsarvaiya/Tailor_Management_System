@@ -1,0 +1,10 @@
+Array
+(
+    [id] => 10
+    [product_name] => chado
+    [category] => clothes
+    [description] => chado peri le
+    [price] => 500
+    [stock] => 2
+    [image_path] => http://localhost/backend/uploads/1741694330_Screenshot (2).png
+)

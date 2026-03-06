@@ -1,0 +1,14 @@
+{
+    "name": "vendor_name/fabric_fusion",
+    "description": "\"An E-Commerce platform for managing multiple tailors,products, and customer data.\"",
+    "type": "project",
+    "require": {
+        "phpmailer/phpmailer": "^6.9",
+        "razorpay/razorpay": "^2.9",
+        "dompdf/dompdf": "^3.1"
+    },
+    "require-dev": {
+        "phpmailer/phpmailer": "^6.9"
+    },
+    "minimum-stability": "stable"
+}
